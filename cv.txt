@@ -1,0 +1,20 @@
+Jean Dupont
+Développeur logiciel
+
+Compétences techniques:
+- Python (5 ans)
+- Java (3 ans)
+- JavaScript
+- C++
+- SQL
+
+Outils:
+- Excel
+- Power BI
+- SAP
+- Salesforce
+- Tableau
+
+Certifications:
+- AWS Certified Developer
+- PMP
